@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="bn" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Basirah Academy — بصيرة أكاديمي | Learn. Reflect. Practice.</title>
+<meta name="description" content="Basirah Academy — ইসলামি জ্ঞান ও ইংরেজি শেখা নিয়ে প্রতিদিনের ছোট পাঠ, কুইজ ও চিন্তার খোরাক। Islamic knowledge, research and intellectual development.">
+<meta property="og:title" content="Basirah Academy — Learn. Reflect. Practice.">
+<meta property="og:description" content="ইসলামি জ্ঞান ও ইংরেজি শেখা নিয়ে প্রতিদিনের ছোট পাঠ, কুইজ ও চিন্তার খোরাক।">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/basirah-logo.jpg">
+<link rel="icon" href="assets/basirah-logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Noto+Serif+Bengali:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Amiri:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{
+  --emerald:#142B27; --emerald-2:#1C3A34; --ivory:#F5F1E8; --ivory-2:#EFE8DA;
+  --gold:#B99A65; --gold-2:#A3864F; --navy:#263B50; --sand:#E7E0D3; --charcoal:#343A36;
+  --bg:var(--ivory); --bg-soft:#FBF8F1; --surface:#FFFDF8; --text:#22302B; --muted:#5C6A63;
+  --line:#DDD3BE; --header-bg:rgba(245,241,232,.94); --shadow:0 18px 45px rgba(20,43,39,.13);
+}
+[data-theme="dark"]{
+  --bg:#0E1B18; --bg-soft:#12241F; --surface:#16291F; --text:#EDE6D6; --muted:#B4BBA9;
+  --line:#2C4238; --header-bg:rgba(14,27,24,.94); --shadow:0 18px 45px rgba(0,0,0,.45);
+  --ivory-2:#1A2E28; --sand:#223A31;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Hind Siliguri',sans-serif;background:var(--bg);color:var(--text);line-height:1.75;font-size:17px;transition:background .3s,color .3s}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.en{font-family:'Cormorant Garamond',serif}
+.ar{font-family:'Amiri',serif;direction:rtl}
+h1,h2,h3{font-family:'Noto Serif Bengali',serif;line-height:1.35;font-weight:700}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:.72rem;font-weight:600;color:var(--gold-2)}
+[data-theme="dark"] .eyebrow{color:var(--gold)}
+/* header */
+header{position:sticky;top:0;z-index:60;background:var(--header-bg);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:16px;padding:10px 0}
+.brand{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.brand img{width:52px;height:52px;object-fit:cover;border-radius:50%;border:2px solid var(--gold)}
+.brand .bn{font-family:'Cormorant Garamond',serif;font-size:1.28rem;font-weight:700;letter-spacing:.06em;line-height:1.1;color:var(--emerald)}
+[data-theme="dark"] .brand .bn{color:var(--ivory)}
+.brand .bt{font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-2)}
+nav.main{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
+nav.main a{font-size:.86rem;font-weight:500;padding:6px 9px;border-radius:6px;color:var(--text)}
+nav.main a:hover{background:var(--ivory-2);color:var(--gold-2)}
+.icon-btn{margin-left:8px;flex-shrink:0;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--text);cursor:pointer;font-size:1rem;display:grid;place-items:center}
+.icon-btn:hover{border-color:var(--gold)}
+#menuBtn{display:none}
+.drawer{display:none;border-top:1px solid var(--line);padding:10px 0 16px}
+.drawer.open{display:block}
+.drawer a{display:block;padding:9px 6px;font-weight:500;border-bottom:1px solid var(--line)}
+.drawer a:last-child{border-bottom:none}
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(150deg,var(--emerald) 0%,var(--emerald-2) 55%,var(--navy) 130%);color:var(--ivory)}
+.hero::before{content:"";position:absolute;inset:0;opacity:.10;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23B99A65' stroke-width='1'%3E%3Cpath d='M48 6 L60 36 L90 48 L60 60 L48 90 L36 60 L6 48 L36 36 Z'/%3E%3Ccircle cx='48' cy='48' r='12'/%3E%3C/g%3E%3C/svg%3E");}
+.hero-in{position:relative;padding:78px 0 70px;display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}
+.hero .ar{font-size:1.5rem;color:var(--gold)}
+.hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(2.6rem,6vw,4.4rem);letter-spacing:.04em;line-height:1.05;margin:8px 0 4px}
+.hero .tag{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(1.25rem,2.6vw,1.7rem);color:var(--gold)}
+.hero p.lead{margin-top:20px;font-size:1.13rem;color:#E8E0CC;max-width:34em}
+.hero p.bio{margin-top:12px;color:#C9CFBE;max-width:34em}
+.cta{margin-top:30px;display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 26px;border-radius:999px;font-weight:600;font-size:.98rem;transition:.2s}
+.btn-gold{background:var(--gold);color:#1B2A24}
+.btn-gold:hover{background:#C9AB77;transform:translateY(-1px)}
+.btn-ghost{border:1px solid rgba(245,241,232,.55);color:var(--ivory)}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
+.hero-logo{justify-self:center;text-align:center}
+.hero-logo img{width:min(320px,72vw);aspect-ratio:1;object-fit:cover;border-radius:50%;border:3px solid var(--gold);box-shadow:0 24px 60px rgba(0,0,0,.4);margin:0 auto}
+.hero-logo figcaption{margin-top:16px;font-size:.85rem;letter-spacing:.18em;text-transform:uppercase;color:#C9CFBE}
+/* sections */
+section{padding:72px 0}
+section.alt{background:var(--bg-soft)}
+.sec-head{max-width:44em;margin-bottom:40px}
+.sec-head h2{font-size:clamp(1.7rem,3.6vw,2.4rem);margin:8px 0 10px;color:var(--emerald)}
+[data-theme="dark"] .sec-head h2{color:var(--ivory)}
+.sec-head p{color:var(--muted)}
+.rule{width:64px;height:3px;background:var(--gold);border-radius:2px;margin-top:16px}
+/* domain cards */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:10px;padding:28px 26px;box-shadow:0 4px 18px rgba(20,43,39,.05);transition:.25s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.card .num{font-family:'Cormorant Garamond',serif;font-size:1rem;color:var(--gold-2);letter-spacing:.15em}
+.card h3{font-size:1.28rem;margin:6px 0 2px}
+.card .en-sub{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--muted);font-size:1.02rem}
+.card p{color:var(--muted);font-size:.96rem;margin-top:10px}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
+.chip{font-size:.78rem;padding:3px 11px;border:1px solid var(--line);border-radius:999px;background:var(--bg-soft);color:var(--muted)}
+.soon{display:inline-block;margin-top:18px;font-size:.8rem;font-weight:600;letter-spacing:.06em;color:var(--gold-2);border:1px dashed var(--gold);padding:4px 14px;border-radius:999px}
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.about-grid p{margin-bottom:16px;color:var(--text)}
+.pillars{display:grid;gap:16px}
+.pillar{display:flex;gap:18px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:22px}
+.pillar .pn{font-family:'Cormorant Garamond',serif;font-size:1.9rem;font-weight:700;color:var(--gold);line-height:1}
+.pillar h3{font-size:1.1rem}
+.pillar p{color:var(--muted);font-size:.95rem;margin:4px 0 0}
+blockquote{border-left:3px solid var(--gold);padding:6px 0 6px 22px;margin:26px 0;font-family:'Noto Serif Bengali',serif;font-size:1.12rem}
+blockquote .src{display:block;margin-top:8px;font-family:'Hind Siliguri',sans-serif;font-size:.88rem;color:var(--muted)}
+/* article */
+.article-card{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:var(--shadow);display:grid;grid-template-columns:.9fr 1.1fr}
+.article-card .cover{background:linear-gradient(150deg,var(--emerald),var(--navy));color:var(--ivory);padding:44px 36px;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden}
+.article-card .cover::before{content:"";position:absolute;inset:0;opacity:.12;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23B99A65' stroke-width='1'%3E%3Cpath d='M48 6 L60 36 L90 48 L60 60 L48 90 L36 60 L6 48 L36 36 Z'/%3E%3C/g%3E%3C/svg%3E");}
+.article-card .cover>*{position:relative}
+.article-card .cover .ar{font-size:2.4rem;color:var(--gold)}
+.article-card .cover h3{font-size:1.55rem;margin-top:10px}
+.article-card .body{padding:40px 38px}
+.article-card .body p{color:var(--muted);margin-bottom:14px}
+.meta{font-size:.85rem;color:var(--gold-2);font-weight:600;letter-spacing:.05em}
+.read-btn{margin-top:8px;background:var(--emerald);color:var(--ivory);border:none;padding:12px 28px;border-radius:999px;font-family:inherit;font-weight:600;font-size:.98rem;cursor:pointer}
+.read-btn:hover{background:var(--emerald-2)}
+[data-theme="dark"] .read-btn{background:var(--gold);color:#1B2A24}
+.reader{display:none;margin-top:34px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:52px clamp(22px,6vw,72px);box-shadow:var(--shadow)}
+.reader.open{display:block}
+.reader .inner{max-width:42em;margin:0 auto}
+.reader h2{font-size:clamp(1.6rem,3.4vw,2.2rem);text-align:center}
+.reader .sub{text-align:center;color:var(--muted);margin:10px 0 34px}
+.reader h3{font-size:1.25rem;margin:34px 0 10px;color:var(--emerald)}
+[data-theme="dark"] .reader h3{color:var(--gold)}
+.reader p{margin-bottom:16px;font-size:1.06rem;text-align:justify}
+.reader .refs{margin-top:36px;border-top:1px solid var(--line);padding-top:20px;font-size:.94rem;color:var(--muted)}
+.reader .refs p{text-align:left;margin-bottom:6px;font-size:.94rem}
+/* media / contact */
+.media-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.media-card{border-radius:12px;padding:38px 34px;color:var(--ivory);position:relative;overflow:hidden}
+.media-card.fb{background:linear-gradient(140deg,var(--navy),#1B2C3D)}
+.media-card.yt{background:linear-gradient(140deg,var(--emerald),var(--emerald-2))}
+.media-card h3{font-size:1.45rem;margin-bottom:8px}
+.media-card p{color:#D8DCCB;margin-bottom:20px}
+.media-card .btn-gold{font-size:.92rem;padding:10px 22px}
+.note{margin-top:26px;color:var(--muted);font-size:.95rem;max-width:46em}
+/* footer */
+footer{background:var(--emerald);color:#D9DCCB;padding:60px 0 34px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+footer h4{font-family:'Cormorant Garamond',serif;letter-spacing:.12em;text-transform:uppercase;font-size:.95rem;color:var(--gold);margin-bottom:16px}
+footer a{display:block;padding:4px 0;color:#D9DCCB;font-size:.95rem}
+footer a:hover{color:var(--gold)}
+.foot-brand{display:flex;gap:14px;align-items:center;margin-bottom:14px}
+.foot-brand img{width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid var(--gold)}
+.foot-brand .bn{font-family:'Cormorant Garamond',serif;font-size:1.35rem;font-weight:700;color:var(--ivory);line-height:1.1}
+.copy{border-top:1px solid rgba(245,241,232,.18);margin-top:44px;padding-top:22px;font-size:.88rem;color:#A9B3A2;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:980px){
+  nav.main{display:none}
+  #menuBtn{display:grid}
+  .hero-in{grid-template-columns:1fr;text-align:center;padding:56px 0 54px}
+  .hero p.lead,.hero p.bio{margin-left:auto;margin-right:auto}
+  .cta{justify-content:center}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .about-grid,.media-grid,.article-card{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:600px){
+  body{font-size:16px}
+  section{padding:52px 0}
+  .grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .brand .bt{display:none}
+  .article-card .body{padding:30px 24px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#home" aria-label="Basirah Academy — হোম">
+      <img src="assets/basirah-logo.jpg" alt="Basirah Academy লোগো">
+      <span><span class="bn">BASIRAH ACADEMY</span><br><span class="bt">Learn · Reflect · Practice</span></span>
+    </a>
+    <nav class="main" aria-label="প্রধান মেনু">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#islamic-studies">Islamic Studies</a>
+      <a href="#fiqh">Fiqh</a><a href="#philosophy">Philosophy</a><a href="#history">History</a>
+      <a href="#politics">Politics</a><a href="#research">Research</a><a href="#articles">Articles</a>
+      <a href="#media">Media</a><a href="#books">Books</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="icon-btn" id="themeBtn" aria-label="ডার্ক মোড চালু/বন্ধ করুন" title="Light / Dark">☾</button>
+    <button class="icon-btn" id="menuBtn" aria-label="মেনু খুলুন" aria-expanded="false">☰</button>
+  </div>
+  <div class="wrap drawer" id="drawer">
+    <a href="#home">Home — হোম</a><a href="#about">About — পরিচিতি</a>
+    <a href="#islamic-studies">Islamic Studies — ইসলামি অধ্যয়ন</a><a href="#fiqh">Fiqh — ফিকহ</a>
+    <a href="#philosophy">Philosophy — দর্শন</a><a href="#history">History — ইতিহাস ও সভ্যতা</a>
+    <a href="#politics">Politics — রাজনীতি ও ভূরাজনীতি</a><a href="#research">Research — গবেষণা</a>
+    <a href="#articles">Articles — প্রবন্ধ</a><a href="#media">Media — মিডিয়া ও লেকচার</a>
+    <a href="#books">Books — বই ও সম্পদ</a><a href="#contact">Contact — যোগাযোগ</a>
+  </div>
+</header>
+
+<main id="home">
+<!-- HERO -->
+<div class="hero">
+  <div class="wrap hero-in">
+    <div>
+      <div class="ar" lang="ar">بصيرة أكاديمي</div>
+      <h1>BASIRAH ACADEMY</h1>
+      <div class="tag">Learn. Reflect. Practice.</div>
+      <p class="lead">জ্ঞানচর্চা, চিন্তার উৎকর্ষ এবং সভ্যতার গভীরতর উপলব্ধির লক্ষ্যে একটি স্বাধীন বুদ্ধিবৃত্তিক ও শিক্ষামূলক উদ্যোগ।</p>
+      <p class="bio">ইসলামি জ্ঞান ও ইংরেজি শেখা নিয়ে প্রতিদিনের ছোট পাঠ, কুইজ ও চিন্তার খোরাক।</p>
+      <div class="cta">
+        <a class="btn btn-gold" href="#domains">জ্ঞানের ক্ষেত্রসমূহ দেখুন</a>
+        <a class="btn btn-ghost" href="#research">গবেষণা পড়ুন</a>
+      </div>
+    </div>
+    <figure class="hero-logo">
+      <img src="assets/basirah-logo.jpg" alt="Basirah Academy-এর অফিসিয়াল লোগো">
+      <figcaption>Islamic Knowledge · Research · Reflection</figcaption>
+    </figure>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">About Academy</div>
+      <h2>বাসিরাহ একাডেমি সম্পর্কে</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="about-grid">
+      <div>
+        <p><strong>Basirah Academy</strong> একটি অনলাইন ইসলামি শিক্ষা ও গবেষণা উদ্যোগ — ইসলামি অধ্যয়ন, আরবি ভাষা, কুরআন, হাদিস, ইতিহাস, দর্শন ও সামাজিক চিন্তা নিয়ে যুক্তিভিত্তিক, দলিলনির্ভর ও আধুনিক গঠনমূলক লেখা ও পাঠ প্রকাশ করে।</p>
+        <p>‘বাসিরাহ’ অর্থ অন্তর্দৃষ্টি — চোখের দেখার বাইরে সত্যকে উপলব্ধি করার শক্তি। কুরআন দাওয়াহর ভিত্তি হিসেবে এই বাসিরাহকেই নির্দেশ করেছে: অন্ধ অনুকরণ নয়, প্রমাণ ও উপলব্ধির ভিত্তিতে আহ্বান। এই ধারণাই একাডেমির নাম ও কাজের কেন্দ্র।</p>
+        <blockquote>
+          “বলুন, এটাই আমার পথ। আমি আল্লাহর দিকে আহ্বান করি বাসিরাহর ভিত্তিতে, আমি এবং যারা আমার অনুসরণ করে।”
+          <span class="src">— সূরা ইউসুফ, ১২:১০৮</span>
+        </blockquote>
+        <p>প্রতিদিনের ছোট পাঠ, কুইজ, কুরআন-হাদিসের কার্ড, আরবি ভাষা শিক্ষা ও সংক্ষিপ্ত ভিডিও পাঠের পাশাপাশি এখানে ধীরে ধীরে গড়ে উঠবে গবেষণামূলক প্রবন্ধের একটি সংগ্রহ — যাতে জ্ঞান কেবল মুখস্থ তথ্য না হয়ে জীবনের দিশা হয়।</p>
+      </div>
+      <div class="pillars">
+        <div class="pillar"><div class="pn">01</div><div>
+          <h3>Learn — শিখুন</h3>
+          <p>কুরআন, হাদিস, ফিকহ, আরবি ভাষা ও ইংরেজি — প্রামাণ্য সূত্র থেকে ধাপে ধাপে, সহজ ও সুন্দর উপস্থাপনায়।</p>
+        </div></div>
+        <div class="pillar"><div class="pn">02</div><div>
+          <h3>Reflect — চিন্তা করুন</h3>
+          <p>দর্শন, ইতিহাস, সভ্যতা ও সমসাময়িক বিশ্ব নিয়ে গভীর প্রশ্ন — তথ্যের বাইরে অন্তর্দৃষ্টির চর্চা।</p>
+        </div></div>
+        <div class="pillar"><div class="pn">03</div><div>
+          <h3>Practice — আমল করুন</h3>
+          <p>জ্ঞান যেন চরিত্র ও জীবনে প্রতিফলিত হয় — তাকওয়া, সবর, শুকর ও ইখলাসের প্রতিদিনের অনুশীলন।</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DOMAINS -->
+<section class="alt" id="domains">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Explore Knowledge</div>
+      <h2>জ্ঞানের ক্ষেত্রসমূহ</h2>
+      <p>ছয়টি প্রধান ক্ষেত্রে লেখা ও পাঠ সাজানো হচ্ছে। যেসব ক্ষেত্রে এখনো প্রবন্ধ প্রকাশিত হয়নি, সেখানে সৎভাবে ‘শীঘ্রই আসছে’ লেখা আছে — কোনো বানানো লেখা বা সংখ্যা নয়।</p>
+      <div class="rule"></div>
+    </div>
+    <div class="grid">
+      <article class="card" id="islamic-studies">
+        <div class="num">I</div><h3>ইসলামি অধ্যয়ন</h3><div class="en-sub">Islamic Studies</div>
+        <p>কুরআন ও তাফসীর, হাদিস ও উলুমুল হাদিস, আকীদা, ইসলামি নৈতিকতা, তাসাউফ ও তাযকিয়া এবং সমসাময়িক ইসলামি চিন্তা।</p>
+        <div class="chips"><span class="chip">কুরআন অধ্যয়ন</span><span class="chip">তাফসীর</span><span class="chip">হাদিস</span><span class="chip">আকীদা</span><span class="chip">আরবি ভাষা</span></div>
+        <span class="soon">প্রবন্ধ শীঘ্রই আসছে</span>
+      </article>
+      <article class="card" id="fiqh">
+        <div class="num">II</div><h3>ফিকহ ও উসুলুল ফিকহ</h3><div class="en-sub">Fiqh &amp; Usul al-Fiqh</div>
+        <p>ইবাদত ও মুআমালাতের ফিকহ, মাকাসিদুশ শরীআহ, তুলনামূলক ফিকহ ও সমসাময়িক ফিকহি প্রশ্ন — মতভেদ দায়িত্বশীলভাবে উপস্থাপনসহ।</p>
+        <div class="chips"><span class="chip">ফিকহুল ইবাদাত</span><span class="chip">উসুলুল ফিকহ</span><span class="chip">মাকাসিদ</span><span class="chip">তুলনামূলক ফিকহ</span></div>
+        <span class="soon">প্রবন্ধ শীঘ্রই আসছে</span>
+      </article>
+      <article class="card" id="philosophy">
+        <div class="num">III</div><h3>দর্শন ও চিন্তার ইতিহাস</h3><div class="en-sub">Philosophy &amp; Intellectual History</div>
+        <p>ইসলামি দর্শন, গ্রিক ও পাশ্চাত্য দর্শন, জ্ঞানতত্ত্ব, নীতিশাস্ত্র এবং ধারণার ইতিহাস — বড় প্রশ্নগুলোর মুখোমুখি হওয়ার চর্চা।</p>
+        <div class="chips"><span class="chip">ইসলামি দর্শন</span><span class="chip">জ্ঞানতত্ত্ব</span><span class="chip">নীতিশাস্ত্র</span><span class="chip">ধারণার ইতিহাস</span></div>
+        <span class="soon">প্রবন্ধ শীঘ্রই আসছে</span>
+      </article>
+      <article class="card" id="history">
+        <div class="num">IV</div><h3>ইতিহাস ও সভ্যতা</h3><div class="en-sub">History &amp; Civilization</div>
+        <p>নববী যুগ থেকে খিলাফত, আন্দালুস ও উসমানি সভ্যতা, মুসলিম মনীষীগণ, বাংলার মুসলিম ইতিহাস এবং সভ্যতার উত্থান-পতন।</p>
+        <div class="chips"><span class="chip">সীরাত ও প্রাথমিক যুগ</span><span class="chip">আন্দালুস</span><span class="chip">মুসলিম মনীষী</span><span class="chip">বাংলার ইতিহাস</span></div>
+        <span class="soon">প্রবন্ধ শীঘ্রই আসছে</span>
+      </article>
+      <article class="card" id="politics">
+        <div class="num">V</div><h3>রাজনীতি ও ভূরাজনীতি</h3><div class="en-sub">Politics &amp; Geopolitics</div>
+        <p>ইসলামি রাজনৈতিক চিন্তা, রাজনৈতিক মতাদর্শ, রাষ্ট্র ও শাসন, আন্তর্জাতিক সম্পর্ক এবং দক্ষিণ এশিয়া ও মুসলিম বিশ্বের রাজনীতি।</p>
+        <div class="chips"><span class="chip">রাজনৈতিক চিন্তা</span><span class="chip">মতাদর্শ</span><span class="chip">আন্তর্জাতিক সম্পর্ক</span><span class="chip">মিডিয়া ও ক্ষমতা</span></div>
+        <span class="soon">প্রবন্ধ শীঘ্রই আসছে</span>
+      </article>
+      <article class="card" id="society">
+        <div class="num">VI</div><h3>সমাজ, সাহিত্য ও সমসাময়িক বিশ্ব</h3><div class="en-sub">Society, Literature &amp; the Contemporary World</div>
+        <p>সমাজ ও সংস্কৃতি, বাংলা-ইংরেজি-আরবি সাহিত্য, শিক্ষা ও বুদ্ধিবৃত্তিক বিকাশ, প্রযুক্তি ও কৃত্রিম বুদ্ধিমত্তার নৈতিক প্রশ্ন।</p>
+        <div class="chips"><span class="chip">সমাজচিন্তা</span><span class="chip">সাহিত্য</span><span class="chip">শিক্ষা</span><span class="chip">প্রযুক্তি ও AI</span></div>
+        <span class="soon">প্রবন্ধ শীঘ্রই আসছে</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- RESEARCH & ARTICLES -->
+<section id="research">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Research &amp; Articles</div>
+      <h2>গবেষণা ও প্রবন্ধ</h2>
+      <p>গবেষণামূলক লেখা এখানে সূত্রসহ প্রকাশিত হবে। প্রথম গবেষণা-প্রবন্ধটি নিচে সম্পূর্ণ পড়া যাচ্ছে; আরও লেখা ধীরে ধীরে যোগ হবে।</p>
+      <div class="rule"></div>
+    </div>
+    <div id="articles">
+      <article class="article-card">
+        <div class="cover">
+          <div class="ar" lang="ar">بَصِيرَة</div>
+          <h3>বাসিরাহ: কুরআনি অন্তর্দৃষ্টির ধারণা ও জ্ঞানচর্চায় এর তাৎপর্য</h3>
+        </div>
+        <div class="body">
+          <div class="meta">গবেষণামূলক লেখা · Basirah Academy</div>
+          <p style="margin-top:12px">মানুষের জ্ঞান অর্জনের দুটি স্তর আছে: তথ্য সংগ্রহ এবং অন্তর্দৃষ্টি। তথ্য মানুষকে জানায়, কিন্তু অন্তর্দৃষ্টি মানুষকে সঠিক সিদ্ধান্তে পৌঁছায়। কুরআন এই দ্বিতীয় স্তরটিকে একটি বিশেষ পরিভাষায় প্রকাশ করেছে: বাসিরাহ (بَصِيرَة)।</p>
+          <p>এই লেখায় বাসিরাহর ভাষাগত অর্থ, কুরআনে এর ব্যবহার এবং জ্ঞানচর্চা ও দাওয়াহর ক্ষেত্রে এর তাৎপর্য পর্যালোচনা করা হয়েছে — ইবনু মানযুর, রাগিব আল-ইসফাহানি ও ইবনু কাসীরের ব্যাখ্যার আলোকে।</p>
+          <button class="read-btn" id="readBtn" aria-expanded="false" aria-controls="reader">সম্পূর্ণ লেখাটি পড়ুন</button>
+        </div>
+      </article>
+
+      <div class="reader" id="reader">
+        <div class="inner">
+          <h2>বাসিরাহ: কুরআনি অন্তর্দৃষ্টির ধারণা ও জ্ঞানচর্চায় এর তাৎপর্য</h2>
+          <p class="sub">গবেষণামূলক লেখা — Basirah Academy</p>
+          <h3>ভূমিকা</h3>
+          <p>মানুষের জ্ঞান অর্জনের দুটি স্তর আছে: তথ্য সংগ্রহ এবং অন্তর্দৃষ্টি। তথ্য মানুষকে জানায়, কিন্তু অন্তর্দৃষ্টি মানুষকে সঠিক সিদ্ধান্তে পৌঁছায়। কুরআন এই দ্বিতীয় স্তরটিকে একটি বিশেষ পরিভাষায় প্রকাশ করেছে: বাসিরাহ (بَصِيرَة)। এই লেখায় আমরা বাসিরাহর ভাষাগত অর্থ, কুরআনে এর ব্যবহার এবং জ্ঞানচর্চা ও দাওয়াহর ক্ষেত্রে এর তাৎপর্য পর্যালোচনা করব।</p>
+          <h3>১. ভাষাগত অর্থ</h3>
+          <p>বাসিরাহ শব্দটি আরবি ‘বাসারা’ (بَصَرَ) ধাতু থেকে উদ্ভূত, যার অর্থ দেখা, উপলব্ধি করা। অভিধানবিদ ইবনু মানযুর লিসানুল আরবে বাসিরাহকে ব্যাখ্যা করেছেন অন্তরের দৃষ্টি ও সুস্পষ্ট উপলব্ধি হিসেবে। রাগিব আল-ইসফাহানি মুফরাদাতে বলেছেন, বাসার হলো চোখের দৃষ্টি, আর বাসিরাহ হলো অন্তরের সেই শক্তি যা দ্বারা সত্য উপলব্ধি করা যায়। অর্থাৎ চোখ দেখে বাহ্যিক রূপ, বাসিরাহ দেখে বাস্তবতা।</p>
+          <h3>২. কুরআনে বাসিরাহ</h3>
+          <p>কুরআনে বাসিরাহ শব্দটি একবচন ও বহুবচনে (বাসাইর) একাধিকবার এসেছে। সবচেয়ে প্রসিদ্ধ আয়াত সূরা ইউসুফে: “বলুন, এটাই আমার পথ। আমি আল্লাহর দিকে আহ্বান করি বাসিরাহর ভিত্তিতে, আমি এবং যারা আমার অনুসরণ করে।” (১২:১০৮) ইবনু কাসীর তাঁর তাফসীরে ব্যাখ্যা করেছেন, এখানে বাসিরাহ অর্থ সুস্পষ্ট প্রমাণ, নিশ্চিত জ্ঞান ও দৃঢ় প্রত্যয়। অর্থাৎ দাওয়াহ হবে অন্ধ অনুকরণে নয়, প্রমাণ ও উপলব্ধির ভিত্তিতে।</p>
+          <p>সূরা আল-আনআমে আল্লাহ বলেন: “তোমাদের কাছে তোমাদের রবের পক্ষ থেকে বাসাইর (অন্তর্দৃষ্টির প্রমাণসমূহ) এসেছে। যে দেখবে, তা তার নিজের কল্যাণে; যে অন্ধ থাকবে, তা তার নিজের ক্ষতিতে।” (৬:১০৪) এখানে ওহীকেই বাসিরাহ বলা হয়েছে, কারণ ওহী মানুষের অন্তরকে সত্য দেখার যোগ্য করে তোলে।</p>
+          <p>সূরা আল-কিয়ামায় মানুষের নিজের সম্পর্কে বলা হয়েছে: “বরং মানুষ নিজের ব্যাপারে নিজেই বাসিরাহ (সাক্ষী ও অবগত)।” (৭৫:১৪) অর্থাৎ বিবেকের সামনে মানুষ নিজের অবস্থা জানে, অজুহাত তাকে রক্ষা করে না।</p>
+          <h3>৩. বাসিরাহ ও অন্ধত্বের বৈপরীত্য</h3>
+          <p>কুরআন বাসিরাহর বিপরীতে অন্ধত্বকে কেবল চোখের সমস্যা হিসেবে দেখেনি। সূরা আল-হাজ্জে বলা হয়েছে: “প্রকৃতপক্ষে চোখ অন্ধ হয় না, অন্ধ হয় বুকের ভেতরের অন্তর।” (২২:৪৬) এই আয়াত থেকে বোঝা যায়, জ্ঞানের সংকট মূলত তথ্যের অভাব নয়, অন্তর্দৃষ্টির অভাব। তথ্যের যুগে এই সত্যটি আরও প্রাসঙ্গিক: তথ্য প্রচুর, কিন্তু যাচাই, বিচার ও সঠিক সিদ্ধান্তের সক্ষমতা দুর্লভ।</p>
+          <h3>৪. জ্ঞানচর্চায় বাসিরাহর তাৎপর্য</h3>
+          <p>প্রথমত, বাসিরাহ জ্ঞানকে অনুকরণ থেকে মুক্ত করে। যে শিক্ষার্থী দলিল বুঝে শেখে, সে মতভেদের ক্ষেত্রে ন্যায্য হতে পারে। দ্বিতীয়ত, বাসিরাহ যাচাইয়ের সংস্কৃতি গড়ে। সূরা আল-হুজুরাতের তাবাইয়ুনের নির্দেশ (৪৯:৬) বাসিরাহরই ব্যবহারিক রূপ। তৃতীয়ত, বাসিরাহ দাওয়াহকে যুক্তিনির্ভর করে। সূরা আন-নাহলের নির্দেশ, “তোমার রবের পথে আহ্বান করো হিকমত ও উত্তম উপদেশের মাধ্যমে” (১৬:১২৫), বাসিরাহভিত্তিক দাওয়াহর পদ্ধতিগত রূপ।</p>
+          <h3>উপসংহার</h3>
+          <p>বাসিরাহ কোনো অলংকারিক শব্দ নয়; এটি কুরআনি জ্ঞানতত্ত্বের কেন্দ্রীয় ধারণা। চোখের দৃষ্টি যেমন পথ দেখায়, বাসিরাহ তেমনি সত্যের পথে মানুষকে পরিচালিত করে। Basirah Academy নামটি এই ধারণা থেকেই নেওয়া: আমাদের প্রতিটি লেখা, পাঠ ও আলোচনার লক্ষ্য পাঠকের অন্তর্দৃষ্টি গড়ে তোলা, যাতে জ্ঞান কেবল মুখস্থ তথ্য না হয়ে জীবনের দিশা হয়।</p>
+          <div class="refs">
+            <p><strong>সূত্র</strong></p>
+            <p>১. আল-কুরআন: ১২:১০৮; ৬:১০৪; ৭৫:১৪; ২২:৪৬; ৪৯:৬; ১৬:১২৫</p>
+            <p>২. ইবনু কাসীর, তাফসীরুল কুরআনিল আযীম, সূরা ইউসুফ ১০৮ নম্বর আয়াতের ব্যাখ্যা</p>
+            <p>৩. রাগিব আল-ইসফাহানি, আল-মুফরাদাত ফী গারীবিল কুরআন, ‘বাসারা’ ভুক্তি</p>
+            <p>৪. ইবনু মানযুর, লিসানুল আরব, ‘বাসারা’ ভুক্তি</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="note">আরও গবেষণা-প্রবন্ধ, একাডেমিক প্রবন্ধ ও গবেষণা-নোট প্রকাশের প্রস্তুতি চলছে। প্রকাশিত হলেই এই অংশে যুক্ত হবে — তার আগে কোনো শিরোনাম বা লেখক-তালিকা বানিয়ে দেখানো হবে না।</p>
+  </div>
+</section>
+
+<!-- MEDIA -->
+<section class="alt" id="media">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Media &amp; Lectures</div>
+      <h2>মিডিয়া ও ভিডিও পাঠ</h2>
+      <p>প্রতিদিনের ছোট পাঠ, কুরআন-হাদিসের কার্ড, আরবি শিক্ষা ও সংক্ষিপ্ত ভিডিও — ফেসবুক পেজ ও ইউটিউব চ্যানেলে নিয়মিত প্রকাশিত হচ্ছে।</p>
+      <div class="rule"></div>
+    </div>
+    <div class="media-grid">
+      <div class="media-card fb">
+        <div class="eyebrow" style="color:var(--gold)">Facebook Page</div>
+        <h3>Basirah Academy</h3>
+        <p>প্রতিদিনের ছোট পাঠ, কুইজ, কুরআন-হাদিসের ফটোকার্ড ও ভিডিও রিলস — পেজটি ফলো করে প্রতিদিনের পাঠ পান।</p>
+        <a class="btn btn-gold" href="https://www.facebook.com/61582541071586" target="_blank" rel="noopener">ফেসবুক পেজে যান</a>
+      </div>
+      <div class="media-card yt">
+        <div class="eyebrow" style="color:var(--gold)">YouTube Channel</div>
+        <h3>Arman Alahi</h3>
+        <p>ইসলামি গল্প, তাকওয়া-ভিত্তিক পাঠ ও শিক্ষামূলক শর্টস — ইউটিউব চ্যানেলে দেখুন ও সাবস্ক্রাইব করুন।</p>
+        <a class="btn btn-gold" href="https://www.youtube.com/@armanalahi-1" target="_blank" rel="noopener">ইউটিউব চ্যানেলে যান</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKS -->
+<section id="books">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Books &amp; Resources</div>
+      <h2>বই ও পাঠ-সম্পদ</h2>
+      <p>নির্বাচিত বইয়ের পরিচিতি, পর্যালোচনা ও পাঠ-সংগ্রহ এই অংশে সাজানো হবে — ইসলামি ধ্রুপদি গ্রন্থ, দর্শন, ইতিহাস ও রাজনৈতিক চিন্তার বই নিয়ে।</p>
+      <div class="rule"></div>
+    </div>
+    <div class="grid">
+      <article class="card"><div class="num">I</div><h3>ইসলামি ধ্রুপদি গ্রন্থ</h3><div class="en-sub">Islamic Classical Books</div>
+        <p>তাফসীর, হাদিস, ফিকহ ও আকীদার মূল গ্রন্থসমূহের পরিচিতি ও পাঠ-নির্দেশনা।</p><span class="soon">শীঘ্রই আসছে</span></article>
+      <article class="card"><div class="num">II</div><h3>দর্শন ও ইতিহাস</h3><div class="en-sub">Philosophy &amp; History</div>
+        <p>দর্শন, সভ্যতা ও চিন্তার ইতিহাসের গুরুত্বপূর্ণ বইয়ের পর্যালোচনা ও মূল যুক্তির বিশ্লেষণ।</p><span class="soon">শীঘ্রই আসছে</span></article>
+      <article class="card"><div class="num">III</div><h3>সমসাময়িক চিন্তা</h3><div class="en-sub">Contemporary Thought</div>
+        <p>রাজনীতি, সমাজ, মিডিয়া ও আধুনিক বিশ্ব নিয়ে সমসাময়িক বুদ্ধিবৃত্তিক রচনার পাঠ।</p><span class="soon">শীঘ্রই আসছে</span></article>
+    </div>
+    <p class="note">কপিরাইটযুক্ত বই অনুমতি ছাড়া ডাউনলোডের জন্য দেওয়া হবে না; এখানে থাকবে পরিচিতি, পর্যালোচনা ও পাঠ-নির্দেশনা।</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="alt" id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Contact</div>
+      <h2>যোগাযোগ</h2>
+      <p>প্রশ্ন, মতামত বা লেখা পাঠানোর জন্য আপাতত ফেসবুক পেজেই বার্তা পাঠান — সেখানেই প্রতিদিনের পাঠ ও আলোচনা চলে।</p>
+      <div class="rule"></div>
+    </div>
+    <div class="media-grid">
+      <div class="media-card fb">
+        <div class="eyebrow" style="color:var(--gold)">Message Us</div>
+        <h3>ফেসবুক পেজে বার্তা পাঠান</h3>
+        <p>Basirah Academy ফেসবুক পেজে মেসেজ করুন; পাঠ-সংক্রান্ত প্রশ্ন ও মতামত সেখানেই নেওয়া হয়।</p>
+        <a class="btn btn-gold" href="https://www.facebook.com/61582541071586" target="_blank" rel="noopener">Basirah Academy — Facebook</a>
+      </div>
+      <div class="media-card yt">
+        <div class="eyebrow" style="color:var(--gold)">Watch &amp; Learn</div>
+        <h3>ইউটিউবে পাঠ দেখুন</h3>
+        <p>ভিডিও পাঠ ও শর্টসের জন্য Arman Alahi ইউটিউব চ্যানেলটি অনুসরণ করুন।</p>
+        <a class="btn btn-gold" href="https://www.youtube.com/@armanalahi-1" target="_blank" rel="noopener">@armanalahi-1 — YouTube</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <img src="assets/basirah-logo.jpg" alt="Basirah Academy লোগো">
+          <div><div class="bn">BASIRAH ACADEMY</div><div class="ar" lang="ar" style="color:var(--gold)">بصيرة أكاديمي</div></div>
+        </div>
+        <p style="max-width:30em">Learn. Reflect. Practice.<br>ইসলামি জ্ঞান ও ইংরেজি শেখা নিয়ে প্রতিদিনের ছোট পাঠ, কুইজ ও চিন্তার খোরাক।</p>
+      </div>
+      <div>
+        <h4>Navigate</h4>
+        <a href="#home">Home</a><a href="#about">About Academy</a><a href="#research">Research</a>
+        <a href="#articles">Articles</a><a href="#media">Media &amp; Lectures</a>
+        <a href="#books">Books &amp; Resources</a><a href="#contact">Contact</a>
+      </div>
+      <div>
+        <h4>Knowledge</h4>
+        <a href="#islamic-studies">Islamic Studies</a><a href="#fiqh">Fiqh</a>
+        <a href="#philosophy">Philosophy</a><a href="#history">History &amp; Civilization</a>
+        <a href="#politics">Politics &amp; Geopolitics</a>
+        <a href="https://www.facebook.com/61582541071586" target="_blank" rel="noopener">Facebook — Basirah Academy</a>
+        <a href="https://www.youtube.com/@armanalahi-1" target="_blank" rel="noopener">YouTube — @armanalahi-1</a>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 Basirah Academy. সর্বস্বত্ব সংরক্ষিত।</span>
+      <span class="en" style="font-style:italic">A place where knowledge is studied, ideas are examined, and wisdom is put into practice.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById('themeBtn');
+  function apply(t){root.setAttribute('data-theme',t);btn.textContent=(t==='dark')?'☀':'☾';
+    try{localStorage.setItem('basirah-theme',t);}catch(e){}}
+  var saved=null; try{saved=localStorage.getItem('basirah-theme');}catch(e){}
+  if(saved){apply(saved);}
+  else if(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches){apply('dark');}
+  btn.addEventListener('click',function(){
+    apply(root.getAttribute('data-theme')==='dark'?'light':'dark');});
+
+  var menuBtn=document.getElementById('menuBtn'), drawer=document.getElementById('drawer');
+  menuBtn.addEventListener('click',function(){
+    var open=drawer.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');});
+  drawer.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){drawer.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');}});
+
+  var readBtn=document.getElementById('readBtn'), reader=document.getElementById('reader');
+  readBtn.addEventListener('click',function(){
+    var open=reader.classList.toggle('open');
+    readBtn.setAttribute('aria-expanded',open?'true':'false');
+    readBtn.textContent=open?'লেখাটি বন্ধ করুন':'সম্পূর্ণ লেখাটি পড়ুন';
+    if(open){reader.scrollIntoView({behavior:'smooth',block:'start'});}});
+})();
+</script>
+</body>
+</html>
